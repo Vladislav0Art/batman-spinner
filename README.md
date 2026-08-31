@@ -1,4 +1,4 @@
-# batman-spinner
+# I'm Batman! Spinner
 
 <p align="center">
   <img src="assets/banner.jpg" alt="Бэтмен на крыше Готэма" width="100%">
