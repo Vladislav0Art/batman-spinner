@@ -1,7 +1,7 @@
 # batman-spinner
 
 <p align="center">
-  <img src="assets/batman.jpg" alt="Бэтмен на крыше Готэма" width="100%">
+  <img src="assets/banner.jpg" alt="Бэтмен на крыше Готэма" width="100%">
 </p>
 
 Спиннер Claude Code («Diggling…») говорит цитатами Бэтмена.
